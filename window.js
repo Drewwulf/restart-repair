@@ -1,4 +1,6 @@
-let closeW = document.getElementById("secClose");
+const closeW = document.getElementById("secClose");
+
+
 function funcCloseWindow() {
     closeW.classList.add("animete2");
     setTimeout(()=>{ closeW.style.display = "none";document.body.style.overflow = "auto" },200)

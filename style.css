@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Xmind:ital,wght@0,100..900;1,100..900&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap");
 body {
     margin: 0;
 }
@@ -87,13 +87,12 @@ body {
     font-family: "Sofia Sans", sans-serif;
     text-shadow: 1px 0 1px black;
 }
-@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
-.divAProblem{
-    
+@import url("https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap");
+.divAProblem {
     display: flex;
     justify-content: space-evenly;
 }
-.divAProblem a {
+.divAProblem button {
     text-decoration: none;
     color: #ffffff;
     border: 3px solid black;
@@ -103,67 +102,71 @@ body {
     font-family: "Tektur", sans-serif;
     margin-top: 6vh;
     background-color: gray;
-    width: 40vh
+    width: 40vh;
 }
-.secProblem h2{
+.secProblem h2 {
     font-size: 4vh;
     font-family: "Tektur", sans-serif;
 }
-.secProblem{
+.secProblem {
     text-align: center;
     width: 50vw;
-    height: 50vh;
+    padding: 40px;
+    min-height: 50vh;
     flex-direction: column;
     justify-content: center;
     border: 2px solid black;
     border-radius: 30px;
     background-color: #b5b5b5;
-    top: calc(50% - 25vh);
-    left: calc(50% - 25vw);
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+
     display: none;
     position: fixed;
 }
-.butClose{
+.butClose {
     position: absolute;
-    left:5vh;
+    left: 5vh;
     top: 5vh;
     border: 1px solid black;
-    border-radius :20px;
+    border-radius: 20px;
     background-color: gray;
     font-weight: 600;
     font-size: 110%;
-    cursor: pointer
+    cursor: pointer;
 }
-.animete{
+.animete {
     animation-name: windowOppen;
     animation-duration: 0.3s;
     animation-iteration-count: 1;
 }
-.animete2{
+.animete2 {
     animation-name: windowClose;
     animation-duration: 0.3s;
     animation-iteration-count: 1;
 }
-@keyframes windowOppen{
-    0%{
-        transform: scale(0.3);
+@keyframes windowOppen {
+    0% {
+        transform: scale(0.3) translate(-50%, -50%);;
     }
-    50%{
-        transform: scale(1.1)
+    50% {
+        transform: scale(1.1)  translate(-50%, -50%);
     }
-    100%{
-        transform: scale(1);
+    100% {
+        transform: scale(1)  translate(-50%, -50%);
     }
 }
-@keyframes windowClose{
-    0%{
-        transform: scale(1);
+@keyframes windowClose {
+    0% {
+        transform: scale(1) translate(-50%, -50%);
     }
-    100%{
-        transform: scale(0.3);
-  }}
-@import url('https://fonts.googleapis.com/css2?family=Xmind:ital,wght@0,100..900;1,100..900&display=swap');
-body{
+    100% {
+        transform: scale(0.3) translate(-50%, -50%);
+    }
+}
+@import url("https://fonts.googleapis.com/css2?family=Xmind:ital,wght@0,100..900;1,100..900&display=swap");
+body {
     margin: 0;
 }
 .nav {
@@ -180,33 +183,33 @@ body{
     align-items: center;
     margin: 0;
 }
-.div1 img{
+.div1 img {
     width: 35px;
     margin: 0;
 }
-.div1 p{
+.div1 p {
     font-size: 2.5rem;
     margin: 0;
     padding-right: 5px;
 }
-.div1 h1{
+.div1 h1 {
     font-family: "Noto Sans", sans-serif;
     font-size: 3rem;
     margin: 0;
     text-shadow: 1px 1px 10px rgba(255, 255, 255, 0.54);
 }
-.div2{
+.div2 {
     width: 100%;
     text-align: center;
 }
-.div2 p{
-     font-family: "Xmind", sans-serif;
+.div2 p {
+    font-family: "Xmind", sans-serif;
     font-size: 1.5rem;
     margin: 0;
     text-shadow: 1px 2px 5px rgba(255, 255, 255, 0.54);
     font-weight: 600;
 }
-.secRepair{
+.secRepair {
     padding-top: 200px;
     display: flex;
     color: black;
@@ -214,19 +217,18 @@ body{
     align-items: center;
     background: linear-gradient(165deg, #b9b9b9 50%, #ffffff);
 }
-.divRepair h2{
+.divRepair h2 {
     margin: 0;
     font-size: 50px;
     font-family: "Balsamiq Sans", sans-serif;
 }
-.divRepair p{
+.divRepair p {
     margin-bottom: 30px;
     margin-top: 30px;
     font-size: 20px;
     font-family: "Balsamiq Sans", sans-serif;
-
 }
-.divRepair button{
+.divRepair button {
     font-size: 25px;
     padding: 15px;
     border-radius: 20px;
@@ -235,181 +237,166 @@ body{
     align-items: center;
     justify-content: center;
     border: 0;
-    
 }
-.divImgPhone img{
+.divImgPhone img {
     width: 25vw;
 }
-.footer{
-    background-color: rgba(107, 107, 107, 0.74); 
+.footer {
+    background-color: rgba(107, 107, 107, 0.74);
     border-bottom: 1px solid black;
 }
-.footerDiv{
+.footerDiv {
     width: 90%;
     padding-top: 20px;
     margin: 0 auto;
     padding-bottom: 20px;
 }
-.divDadFooter{
+.divDadFooter {
     width: 100%;
     display: flex;
     justify-content: space-between;
 }
-.divMiniFot1{
+.divMiniFot1 {
     width: 40%;
-    }
-.divMiniFot1 p{
+}
+.divMiniFot1 p {
     font-size: 1.3rem;
     font-family: "Sofia Sans", sans-serif;
-     text-shadow: 1px 0 1px black;
+    text-shadow: 1px 0 1px black;
 }
-.divMiniFot2{
+.divMiniFot2 {
     width: 30%;
-   text-align: right;
+    text-align: right;
 }
-.divMiniFot2 h2{
+.divMiniFot2 h2 {
     font-size: 1.7rem;
     font-family: "Balsamiq Sans", sans-serif;
 }
-.divMiniMiniFot2{
+.divMiniMiniFot2 {
     display: flex;
     justify-content: right;
     gap: 7px;
 }
-.divMiniFot3{
+.divMiniFot3 {
     text-align: center;
-    margin:  0;
-}
-.divMiniFot3 p{
-    font-size: 1.1rem;
-      font-family: "Sofia Sans", sans-serif;
     margin: 0;
 }
-@media(max-width:1000px){
-    .div1 h1{
+.divMiniFot3 p {
+    font-size: 1.1rem;
+    font-family: "Sofia Sans", sans-serif;
+    margin: 0;
+}
+@media (max-width: 1000px) {
+    .div1 h1 {
         font-size: 6rem;
     }
-    .div1 img{
+    .div1 img {
         width: 80px;
     }
-    .div1 p{
+    .div1 p {
         font-size: 6rem;
     }
-    .div2 p{
+    .div2 p {
         font-size: 3rem;
     }
-    .divMiniSec h2{
+    .divMiniSec h2 {
         font-size: 5rem;
     }
-    .divMiniSec h3{
+    .divMiniSec h3 {
         font-size: 2.7rem;
     }
-    .ul li{
+    .ul li {
         font-size: 2rem;
     }
-    .divMiniFot1 p
-    {
+    .divMiniFot1 p {
         font-size: 1.8rem;
     }
-    .divMiniFot1{
+    .divMiniFot1 {
         width: 100%;
         margin: 30px;
     }
-    .divMiniFot2{
+    .divMiniFot2 {
         width: 45%;
     }
-    .divMiniFot2 h2{
+    .divMiniFot2 h2 {
         font-size: 2rem;
     }
     .divMiniMiniFot2 {
         gap: 15px;
         padding: 20px;
     }
-    .divMiniMiniFot2 img{
+    .divMiniMiniFot2 img {
         width: 130%;
     }
-    .divMiniFot3 p{
+    .divMiniFot3 p {
         font-size: 1.8rem;
     }
-    .divDadFooter{
+    .divDadFooter {
         display: block;
     }
-    .divMiniFot2{
+    .divMiniFot2 {
         width: 100%;
         text-align: center;
     }
-    .divMiniFot2 h2{
+    .divMiniFot2 h2 {
         margin: 0;
         font-size: 2.8rem;
     }
-    .divMiniMiniFot2{
+    .divMiniMiniFot2 {
         justify-content: center;
     }
-    .divMiniMiniFot2 img{
+    .divMiniMiniFot2 img {
         width: 60px;
     }
     .divDadSec {
         min-height: 100%;
     }
     .sectionProNas {
-        min-height: 100vh!important;
+        min-height: 100vh !important;
         background-size: cover;
     }
-    .secRepair{
+    .secRepair {
         display: block;
         text-align: center;
-        
     }
-    .divRepair h2{
+    .divRepair h2 {
         font-size: 6rem;
-        
     }
-    .divRepair p{
+    .divRepair p {
         font-size: 2.7rem;
         margin: 0 auto;
         width: 86%;
         margin-top: 40px;
     }
-    .divRepair button{
+    .divRepair button {
         margin: 0 auto;
         font-size: 3rem;
         width: 40rem;
         margin-top: 100px;
         padding: 30px;
     }
-    .divImgPhone img{
+    .divImgPhone img {
         width: 70vw;
         margin: 0 auto;
         margin-top: 100px;
     }
-    .material-symbols-outlined{
-        font-size:  3rem;
+    .material-symbols-outlined {
+        font-size: 3rem;
     }
-    .divAProblem{
+    .divAProblem {
         display: block;
     }
-    .secProblem{
-        width: 70%;
-        height: 40%
+    .secProblem {
+        width: 75%;
+        height: 55%;
     }
-    .butClose{
-      font-size: 5rem ;
-        padding: 0.7rem;
-        width: 5rem;
-        height: 5rem;
-            border-Radius: 104291px
+    .butClose {
+        border-radius: 255%;
+        padding: 0;
+        width: 60px;
+        height: 60px
+    }
+    .divAProblem button {
+        width: 45rem;
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
