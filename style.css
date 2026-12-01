@@ -48,16 +48,17 @@ body {
 .sectionProNas {
     background-image: url("10d2f429-b789-4e59-99ca-bb4791062a2b.png");
     width: 100%;
-    height: 60vh;
+    min-height: 3vh;
     padding-top: 200px;
-    box-shadow: 0 3px 30px rgba(91, 91, 91, 0.87);
+    position: relative;
 }
 .divDadSec {
     background-color: #a8a8a8;
     width: 80%;
     margin: 0 auto;
     min-height: 100%;
-    box-shadow: 0 0 14px #5b5b5b;
+    box-shadow: 0 0 6px #5b5b5b;
+    padding-bottom: 70px;
 }
 .divMiniSec h2 {
     margin: 0;
@@ -207,7 +208,7 @@ body{
     font-weight: 600;
 }
 .secRepair{
-    padding-top: 200px;
+    padding-top: 10px;
     display: flex;
     color: black;
     justify-content: space-evenly;
@@ -302,14 +303,14 @@ body{
         font-size: 5rem;
     }
     .divMiniSec h3{
-        font-size: 2.7rem;
+        font-size: 3rem;
     }
     .ul li{
-        font-size: 2rem;
+        font-size: 2.2rem;
     }
     .divMiniFot1 p
     {
-        font-size: 1.8rem;
+        font-size: 2.3rem;
     }
     .divMiniFot1{
         width: 100%;
@@ -317,9 +318,6 @@ body{
     }
     .divMiniFot2{
         width: 45%;
-    }
-    .divMiniFot2 h2{
-        font-size: 2rem;
     }
     .divMiniMiniFot2 {
         gap: 15px;
@@ -329,7 +327,7 @@ body{
         width: 130%;
     }
     .divMiniFot3 p{
-        font-size: 1.8rem;
+        font-size: 2.6rem;
     }
     .divDadFooter{
         display: block;
@@ -340,7 +338,7 @@ body{
     }
     .divMiniFot2 h2{
         margin: 0;
-        font-size: 2.8rem;
+        font-size: 4rem;
     }
     .divMiniMiniFot2{
         justify-content: center;
@@ -352,7 +350,7 @@ body{
         min-height: 100%;
     }
     .sectionProNas {
-        min-height: 100vh!important;
+        min-height: 35vh!important;
         background-size: cover;
     }
     .secRepair{
@@ -397,9 +395,10 @@ body{
         padding: 0.7rem;
         width: 5rem;
         height: 5rem;
-            border-Radius: 104291px
+            border-Radius: 104291px;
     }
 }
+
 
 
 
