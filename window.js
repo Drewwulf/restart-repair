@@ -13,3 +13,6 @@ function opnWindow() {
     closeW.classList.add("animete1");
     document.body.style.overflow = "hidden"
 }
+function openTelegram() {
+  window.location.href = "https://t.me/vlad7198";
+}
