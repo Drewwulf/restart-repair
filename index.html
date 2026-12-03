@@ -10,11 +10,11 @@
     </head>
     <body>
         <section id="secClose" class="secProblem animete">
-            <button class="butClose" onclick="funcCloseWindow()">x</button>
+            <button class="butClose" onclick="funcCloseWindow()"><img src="free-icon-close-symbol-7124230.png"></button>
             <h2>Виберіть вашу проблему</h2>
             <div class="divAProblem">
-                <a href="https://t.me/vlad7198">З питання ремону та заміни деталей</a>
-                <a href="https://t.me/danonisimo">З питання розблокування та софту</a>
+                <button onclick="openTelegram()" href="https://t.me/vlad7198">З питання ремону та заміни деталей</button>
+                <button onclick="openTelegram()" href="https://t.me/vlad7198">З питання розблокування та софту</button>
             </div>
         </section>
         <header>
@@ -88,6 +88,22 @@
                     </button>
                     <div divRepairImg></div>
                 </div>
+            </section>  <div style="position: absolute; height: 17vh;width: 100%; background: linear-gradient(
+  to bottom,
+  rgba(150, 150, 150, 0) 5%,
+  rgb(189, 189, 189),
+   #b9b9b9 70%,
+  rgba(109, 109, 109, 0) 90%
+);transform: translateY(-10vh);z-index: 0"></div>
+                <section class="secRepair">
+                  
+            <div class="divRepair">
+        <h2>Твій телефон заслуговує на </h2><h2>другий шанс!</h2>
+               
+            <p>ми швидко та якісно відремонтуємо твій смартфон щоб він служив довше!</p>
+                <button onclick="opnWindow()">Записатися на ремонт<span class="material-symbols-outlined">arrow_forward</span></button>
+                <div divRepairImg></div>
+             </div>
                 <div class="divImgPhone">
                     <img
                         src="%D0%91%D0%B5%D0%B7_%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F__1_-removebg-preview.png" />
