@@ -9,4 +9,5 @@ function opnWindow() {
     document.getElementById("secClose").style.display = "flex";
     closeW.classList.remove("animete2");
     closeW.classList.add("animete1");
+    document.body.style.overflow = "hidden"
 }
