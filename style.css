@@ -51,9 +51,10 @@ body {
     min-height: 3vh;
     padding-top: 200px;
     position: relative;
+    background-size: cover;
 }
 .divDadSec {
-    background-color: #a8a8a8;
+    background-color: #888686;
     width: 80%;
     margin: 0 auto;
     min-height: 100%;
