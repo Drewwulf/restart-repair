@@ -81,6 +81,7 @@ body {
 
 .sectionProNas {
     position: relative;
+    background-image: url("10d2f429-b789-4e59-99ca-bb4791062a2b.webp");
     width: 100%;
     min-height: 3vh;
     padding-top: 200px;
@@ -239,7 +240,7 @@ body {
 ========================= */
 
 .secRepair {
-    padding-top: 200px;
+    padding-top: 20px;
     display: flex;
     color: black;
     justify-content: space-evenly;
