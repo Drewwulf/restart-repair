@@ -380,7 +380,7 @@ body {
     .sectionProNas {
         min-height: auto;
         padding-top: clamp(110px, 25vw, 170px);
-        padding-bottom: 20px;
+        padding-bottom: 0;
     }
 
     .divDadSec {
@@ -562,3 +562,4 @@ body {
     z-index: -100000px;
 }
 /*Danya Kaka*/
+
